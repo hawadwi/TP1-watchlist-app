@@ -11,7 +11,7 @@ nim_owner = os.environ.get('NIM_PRAKTIKAN', '00000000')
  
 # Tema: TXT Variety Show Watchlist
 katalog_data = { 
-    "judul_katalog": f"TXT Variety Show Watchlist Milik {nama_owner}-{nim_owner}", 
+    "judul_katalog": f"TXT Show Watchlist Milik {nama_owner}-{nim_owner}", 
     "pemilik": nama_owner, 
     "nim": nim_owner, 
     "items": [ 
